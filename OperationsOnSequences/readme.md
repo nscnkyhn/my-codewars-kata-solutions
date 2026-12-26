@@ -1,1 +1,0 @@
-This is a solution for kata: https://www.codewars.com/kata/5e4bb05b698ef0001e3344bc
